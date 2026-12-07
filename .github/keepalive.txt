@@ -1,5 +1,5 @@
 Ninebot keepalive
 
-Last keepalive commit: 2026-11-30 09:16 CST
+Last keepalive commit: 2026-12-07 09:16 CST
 Purpose: weekly activity commit so GitHub does not disable the scheduled sign-in workflow after 60 days of inactivity.
 Only this file is touched by keepalive commits; nothing else in the repo is changed.
